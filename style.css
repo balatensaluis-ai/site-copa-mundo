@@ -4,10 +4,6 @@
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
-
-html {
-    scroll-behavior: smooth;
-}
  
 body {
     background-color: #f4f4f4;
@@ -45,84 +41,84 @@ nav a:hover{
     align-items: center;
     text-align: center;
 }
-
+ 
 .banner h2 {
     font-size: 42px;
     margin-bottom: 15px;
 }
-
-.banner p {
+ 
+.banner p{
     font-size: 18px;
 }
-
-.favoritas {
+ 
+.Favoritas {
     padding: 50px;
 }
-
-.favoritas h2 {
+ 
+.Favoritas h2 {
     text-align: center;
     margin-bottom: 30px;
 }
-
+ 
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
 }
-
-.card {
-    background: white;
+ 
+.cards {
+    background-color: white;
     padding: 30px;
     border-radius: 15px;
-    box-shadow: (0, 0, 10px rgba(0,0,0,0.2));
+    box-shadow: (0, 0, 10px rgba(0, 0, 0, 0.2));
     text-align: center;
     transition: 0.3s;
 }
-
+ 
 .card:hover {
-    transform: translateY(-10px);
+    transform: translate(-10px);
 }
-
+ 
 .grupos {
     padding: 50px;
 }
-
+ 
 .grupos h2 {
     text-align: center;
     margin-bottom: 20px;
 }
-
+ 
 table {
     width: 100%;
     border-collapse: collapse;
     background-color: white;
 }
-
+ 
 th {
     background: #006847;
     color: white;
     padding: 15px;
 }
-
+ 
 td {
     padding: 15px;
     text-align: center;
     border-bottom: 1px solid #ddd;
 }
-
+ 
 tr:hover {
-    background-color: #f0f0f0;
+    background: #f0f0f0;
 }
-
+ 
 .jogos {
     padding: 50px;
 }
-
+ 
 .jogos h2 {
     text-align: center;
     margin-bottom: 30px;
 }
-
+ 
 .partida {
     background: white;
     padding: 20px;
@@ -131,36 +127,35 @@ tr:hover {
     display: flex;
     justify-content: center;
     gap: 30px;
-    box-shadow: 0 0 8px rgb(0, 0, 0, 0, 0.15);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
     font-size: 20px;
 }
-
+ 
 footer {
     background-color: #006847;
     color: white;
     text-align: center;
     padding: 20px;
 }
-
-@media(max-width: 800px) {
+ 
+@media (max-width: 800px) {
     header {
         flex-direction: column;
         gap: 15px;
     }
-
+}
     nav {
         display: flex;
         flex-direction: column;
         align-items: center;
         gap: 10px;
     }
-
+ 
     .banner h2 {
         font-size: 30px;
     }
-
+ 
     .partida {
         flex-direction: column;
         gap: 10px;
     }
-}
